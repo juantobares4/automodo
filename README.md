@@ -1,6 +1,4 @@
-# Evaluación Final Integradora 2024 - Parte I y II.
-
-Ingeniería de Software | ITEC Río Cuarto.
+# Automodo App
 
 Objetivo: Desarrrollar un sistema web para compra venta de autos utilizando Django.
 
